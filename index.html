@@ -63,10 +63,11 @@ h2{font-size:clamp(2rem,5vw,2.8rem);color:var(--osc);margin-bottom:18px}
 .card h3{font-size:1.9rem;color:var(--rojo);margin-bottom:10px}
 .card p{max-width:36ch;margin:0 auto}
 
-.contacto dl{display:grid;gap:18px;margin-top:24px}
-@media (min-width:720px){.contacto dl{grid-template-columns:repeat(2,1fr)}}
+.contacto dl{display:grid;gap:22px;margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .contacto dt{font-family:var(--titulo);font-size:1.3rem;color:var(--rojo)}
 .contacto dd{color:#555}
+.contacto dd a{text-decoration:none;color:var(--carbon);overflow-wrap:anywhere}
+.contacto dd a:hover{color:var(--rojo);text-decoration:underline}
 
 footer{background:var(--carbon);color:#ddd;padding:24px 0;font-size:.95rem}
 </style>
@@ -124,16 +125,15 @@ footer{background:var(--carbon);color:#ddd;padding:24px 0;font-size:.95rem}
  </div>
 </section>
 
-<!-- TODO: completar con los datos de contacto reales -->
+<!-- TODO: agregar redes sociales cuando estén disponibles -->
 <section class="contacto" id="contacto">
  <div class="wrap">
   <h2>Contacto</h2>
   <p>Cuéntanos qué necesitas y te responderemos.</p>
   <dl>
-   <div><dt>Teléfono</dt><dd>Por definir</dd></div>
-   <div><dt>Correo</dt><dd>Por definir</dd></div>
-   <div><dt>Dirección</dt><dd>Por definir</dd></div>
-   <div><dt>Redes sociales</dt><dd>Por definir</dd></div>
+   <div><dt>Teléfono</dt><dd><a href="tel:+523336473199">+52 33 3647 3199</a></dd></div>
+   <div><dt>Correo</dt><dd><a href="mailto:arcorojosadecv@gmail.com">arcorojosadecv@gmail.com</a></dd></div>
+   <div><dt>Dirección</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Cruz+del+Sur+3195+Loma+Bonita+Ejidal+Zapopan+Jalisco" target="_blank" rel="noopener">Cruz del Sur 3195, Col. Loma Bonita Ejidal,<br>Zapopan, Jalisco</a></dd></div>
   </dl>
  </div>
 </section>
