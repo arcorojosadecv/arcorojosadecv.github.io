@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arco Rojo | Comercializadora y logística</title>
+<meta name="description" content="Arco Rojo S.A. de C.V. Comercialización y logística.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--rojo:#C02820;--osc:#8C0000;--claro:#FBEDEC;--carbon:#2B2B2B;--blanco:#fff;
+--titulo:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--texto:"Source Sans 3",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--texto);color:var(--carbon);line-height:1.6;font-size:1.0625rem;background:var(--blanco)}
+h1,h2,h3{font-family:var(--titulo);line-height:1.05;font-weight:700;letter-spacing:.2px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+header{position:sticky;top:0;z-index:10;background:var(--blanco);border-bottom:1px solid #eadada}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--titulo);font-weight:700;font-size:1.5rem;color:var(--osc)}
+.marca img{height:40px;width:auto}
+nav ul{list-style:none;padding:0;display:flex;gap:28px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--rojo)}
+.menu{display:none;background:none;border:2px solid var(--osc);color:var(--osc);border-radius:6px;padding:6px 12px;font:600 1rem var(--texto);cursor:pointer}
+@media (max-width:720px){
+ .menu{display:block}
+ nav{position:absolute;top:64px;left:0;right:0;background:var(--blanco);border-bottom:1px solid #eadada;display:none}
+ nav.abierto{display:block}
+ nav ul{flex-direction:column;gap:0;padding:8px 20px 16px}
+ nav a{display:block;padding:12px 0}
+}
+
+.hero{background:var(--osc);color:var(--blanco);padding:56px 0 0;overflow:hidden}
+.hero .wrap{display:grid;gap:40px;align-items:end}
+.hero-texto{padding-bottom:56px}
+.hero h1{font-size:clamp(2.6rem,7vw,4.4rem)}
+.hero p{margin:18px 0 28px;max-width:34ch;font-size:1.15rem;color:#f6dcdc}
+.btn{display:inline-block;padding:12px 26px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--blanco)}
+.btn.lleno{background:var(--blanco);color:var(--osc)}
+.btn.lleno:hover{background:var(--claro)}
+.btn.borde{color:var(--blanco);margin-left:8px}
+.btn.borde:hover{background:rgba(255,255,255,.12)}
+.arco{background:var(--blanco);border-radius:999px 999px 0 0;padding:44px 28px 0;display:flex;justify-content:center}
+.arco img{width:100%;max-width:420px;height:auto;mix-blend-mode:multiply;display:block}
+@media (min-width:860px){.hero .wrap{grid-template-columns:1.1fr .9fr}.hero{padding-top:72px}}
+
+section{padding:72px 0}
+h2{font-size:clamp(2rem,5vw,2.8rem);color:var(--osc);margin-bottom:18px}
+.nosotros .wrap{display:grid;gap:28px;max-width:760px}
+.nosotros p+p{margin-top:12px}
+
+.servicios{background:var(--claro)}
+.cards{display:grid;gap:24px;margin-top:32px}
+@media (min-width:720px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:var(--blanco);border-radius:160px 160px 10px 10px;padding:56px 28px 32px;border-bottom:6px solid var(--rojo);text-align:center}
+.card h3{font-size:1.9rem;color:var(--rojo);margin-bottom:10px}
+.card p{max-width:36ch;margin:0 auto}
+
+.contacto dl{display:grid;gap:18px;margin-top:24px}
+@media (min-width:720px){.contacto dl{grid-template-columns:repeat(2,1fr)}}
+.contacto dt{font-family:var(--titulo);font-size:1.3rem;color:var(--rojo)}
+.contacto dd{color:#555}
+
+footer{background:var(--carbon);color:#ddd;padding:24px 0;font-size:.95rem}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="marca" href="#inicio"><img src="arco.jpg" alt="">Arco Rojo</a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav" aria-label="Principal">
+   <ul>
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap">
+  <div class="hero-texto">
+   <h1>Comercialización y logística, de punta a punta</h1>
+   <p>Arco Rojo conecta a quien vende con quien compra y se encarga del camino entre ambos.</p>
+   <a class="btn lleno" href="#servicios">Ver servicios</a><a class="btn borde" href="#contacto">Contactar</a>
+  </div>
+  <div class="arco"><img src="logo.jpg" alt="Logotipo de Arco Rojo S.A. de C.V."></div>
+ </div>
+</section>
+
+<!-- TODO: reemplazar el texto por la información real de la empresa -->
+<section class="nosotros" id="nosotros">
+ <div class="wrap">
+  <h2>Nosotros</h2>
+  <p>Arco Rojo S.A. de C.V. es una empresa dedicada a la comercialización de productos y a los servicios de logística que los llevan a su destino.</p>
+  <p>Trabajamos para que cada operación sea clara, puntual y confiable, desde el primer contacto hasta la entrega.</p>
+ </div>
+</section>
+
+<section class="servicios" id="servicios">
+ <div class="wrap">
+  <h2>Servicios</h2>
+  <div class="cards">
+   <article class="card">
+    <h3>Comercialización</h3>
+    <p>Compra, venta y distribución de productos para empresas y clientes que necesitan un proveedor confiable.</p>
+   </article>
+   <article class="card">
+    <h3>Logística</h3>
+    <p>Planeación de rutas, transporte y entrega para que tu mercancía llegue en tiempo y forma.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- TODO: completar con los datos de contacto reales -->
+<section class="contacto" id="contacto">
+ <div class="wrap">
+  <h2>Contacto</h2>
+  <p>Cuéntanos qué necesitas y te responderemos.</p>
+  <dl>
+   <div><dt>Teléfono</dt><dd>Por definir</dd></div>
+   <div><dt>Correo</dt><dd>Por definir</dd></div>
+   <div><dt>Dirección</dt><dd>Por definir</dd></div>
+   <div><dt>Redes sociales</dt><dd>Por definir</dd></div>
+  </dl>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">© 2026 Arco Rojo S.A. de C.V. Todos los derechos reservados.</div>
+</footer>
+
+<script>
+const b=document.querySelector('.menu'),n=document.getElementById('nav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('abierto');b.setAttribute('aria-expanded',o)});
+n.addEventListener('click',e=>{if(e.target.tagName==='A'){n.classList.remove('abierto');b.setAttribute('aria-expanded',false)}});
+</script>
+</body>
+</html>
